@@ -1,0 +1,6 @@
+dataset,check,count,examples
+marks,student_id normalized,12,"s118, s120, s142, s144, s159"
+marks,exact duplicate rows,5,
+marks,missing marks,10,
+marks,invalid score or maximum,3,
+attendance,invalid attendance denominator/count,1,

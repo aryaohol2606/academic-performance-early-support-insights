@@ -1,0 +1,6 @@
+subject_id,subject_name,attendance_records,valid_attendance_records,missing_or_invalid_attendance_records,mean_student_attendance_percent,engagement_records,valid_assignment_records,missing_or_invalid_assignment_records,assignment_submission_rate_percent,valid_quiz_records,missing_or_invalid_quiz_records,quiz_participation_rate_percent
+SUB01,Python Programming,100,99,1,69.36,100,100,0,47.0,100,0,51.0
+SUB02,Database Management,100,100,0,71.07,100,100,0,53.2,100,0,49.38
+SUB03,Machine Learning,100,100,0,69.27,100,100,0,50.4,100,0,52.12
+SUB04,Statistics,100,100,0,68.31,100,100,0,51.9,100,0,45.25
+SUB05,Data Structures,100,100,0,68.04,100,100,0,48.3,100,0,46.0

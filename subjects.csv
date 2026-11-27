@@ -1,0 +1,6 @@
+subject_id,subject_name,department,credits
+SUB01,Python Programming,AI & DS,4
+SUB02,Database Management,AI & DS,3
+SUB03,Machine Learning,AI & DS,4
+SUB04,Statistics,AI & DS,3
+SUB05,Data Structures,AI & DS,4

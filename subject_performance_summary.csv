@@ -1,0 +1,21 @@
+subject_id,subject_name,period,assessment_type,assessment_records,valid_scores,missing_or_invalid_scores,pass_count,pass_rate_percent,mean_score_percent,median_score_percent,std_score_percent,min_score_percent,q1_score_percent,q3_score_percent,max_score_percent
+SUB01,Python Programming,Endterm,Exam,100,100,0,80,80.0,63.93,66.0,22.36,25.0,44.0,84.25,100.0
+SUB01,Python Programming,Endterm,Quiz,100,100,0,78,78.0,64.65,65.0,24.5,25.0,40.0,85.0,100.0
+SUB01,Python Programming,Midterm,Exam,100,99,1,77,77.78,59.79,58.0,20.38,27.0,44.5,76.0,100.0
+SUB01,Python Programming,Midterm,Quiz,100,100,0,84,84.0,65.4,70.0,22.96,25.0,45.0,85.0,100.0
+SUB02,Database Management,Endterm,Exam,100,99,1,76,76.77,64.08,69.0,23.47,26.0,41.5,84.0,100.0
+SUB02,Database Management,Endterm,Quiz,100,99,1,84,84.85,62.22,60.0,22.59,25.0,45.0,80.0,100.0
+SUB02,Database Management,Midterm,Exam,100,100,0,79,79.0,63.12,64.5,22.95,25.0,41.75,86.0,99.0
+SUB02,Database Management,Midterm,Quiz,100,99,1,80,80.81,62.47,65.0,23.36,25.0,45.0,80.0,100.0
+SUB03,Machine Learning,Endterm,Exam,100,99,1,82,82.83,63.72,63.0,22.04,27.0,43.0,81.0,100.0
+SUB03,Machine Learning,Endterm,Quiz,100,99,1,78,78.79,61.52,60.0,23.42,25.0,40.0,80.0,100.0
+SUB03,Machine Learning,Midterm,Exam,100,100,0,82,82.0,63.36,62.0,22.66,25.0,42.75,83.5,100.0
+SUB03,Machine Learning,Midterm,Quiz,100,98,2,82,83.67,62.6,65.0,21.33,25.0,45.0,80.0,100.0
+SUB04,Statistics,Endterm,Exam,100,100,0,83,83.0,63.64,63.5,21.66,25.0,45.0,82.25,100.0
+SUB04,Statistics,Endterm,Quiz,100,100,0,79,79.0,58.9,60.0,21.93,25.0,40.0,75.0,100.0
+SUB04,Statistics,Midterm,Exam,100,100,0,80,80.0,62.57,61.0,21.55,26.0,42.0,81.25,100.0
+SUB04,Statistics,Midterm,Quiz,100,99,1,89,89.9,70.05,75.0,21.15,25.0,57.5,87.5,100.0
+SUB05,Data Structures,Endterm,Exam,100,98,2,78,79.59,63.8,64.0,21.48,25.0,44.0,83.0,99.0
+SUB05,Data Structures,Endterm,Quiz,100,100,0,85,85.0,64.4,70.0,21.85,25.0,45.0,80.0,100.0
+SUB05,Data Structures,Midterm,Exam,100,98,2,79,80.61,62.18,62.0,21.52,26.0,41.25,80.75,99.0
+SUB05,Data Structures,Midterm,Quiz,100,100,0,80,80.0,65.25,70.0,24.55,25.0,43.75,90.0,100.0
